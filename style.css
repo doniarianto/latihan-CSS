@@ -1,0 +1,257 @@
+
+body {
+    margin: 0;
+    font-family: "Roboto", sans-serif;
+    background-color: var(--bg-body);
+    color: var(--text-color);
+    line-height: 1.6;
+}
+
+/* Header */
+.kepala {
+    background-color: #A0D6B4;
+    color: #008080;
+    text-align: center;
+    padding: 24px 16px;
+}
+
+.kepala h1 {
+    margin: 0;
+}
+
+/* Menu */
+.menu {
+    background-color: #A0D6B4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.theme-toggle {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+
+    width: 40px;
+    height: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border: 1px solid rgba(0, 128, 128, 0.3);
+    border-radius: 50%;
+
+    background-color: rgba(255, 255, 255, 0.4);
+    color: #008080;
+
+    font-size: 22px;
+    cursor: pointer;
+
+    transition: 0.3s ease;
+}
+
+.theme-toggle:hover {
+    background-color: rgba(0, 128, 128, 0.15);
+    transform: translateY(-50%) rotate(15deg);
+}
+
+.menu ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.menu ul li {
+    margin: 0;
+}
+
+.menu a {
+    display: block;
+    color: #008080;
+    text-decoration: none;
+    padding: 14px 20px;
+}
+
+.menu a:hover {
+    background-color: #8bc9a3;
+}
+
+/* Layout utama */
+.area-utama {
+    display: grid;
+    grid-template-columns: 28% 1fr;
+    gap: 24px;
+    margin: 20px 2%;
+    align-items: start;
+}
+
+/* Sidebar */
+.samping {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    background-color: var(--bg-card);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.samping .profil {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: auto;
+    margin: 0 auto 16px;
+    border-radius: 50%;
+}
+
+.samping h3 {
+    text-align: center;
+    margin-top: 0;
+    color: #008080;
+}
+
+/* Kolom kanan */
+.kolom-kanan {
+    min-width: 0;
+}
+
+/* Kotak konten */
+.tengah {
+    box-sizing: border-box;
+    width: 100%;
+    margin: 0 0 20px 0;
+    padding: 24px;
+    background-color: var(--bg-card);
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.tengah h3 {
+    margin-top: 0;
+    color: #008080;
+}
+
+/* Footer */
+.kaki {
+    clear: both;
+    background-color: #A0D6B4;
+    color: #008080;
+    text-align: center;
+    padding: 24px 16px;
+}
+
+.kaki h3 {
+    margin: 0;
+}
+
+/* Tampilan tablet */
+@media (max-width: 900px) {
+    .area-utama {
+        grid-template-columns: 32% 1fr;
+        gap: 16px;
+    }
+
+    .samping {
+        padding: 16px;
+    }
+
+    .tengah {
+        padding: 20px;
+    }
+}
+
+/* Tampilan HP */
+@media (max-width: 600px) {
+    .kepala {
+        padding: 20px 12px;
+    }
+
+    .kepala h1 {
+        font-size: 26px;
+    }
+
+    .menu ul {
+        justify-content: center;
+    }
+
+    .menu ul li {
+        flex: 1 1 33.33%;
+        text-align: center;
+    }
+
+    .menu a {
+        padding: 12px 8px;
+        font-size: 14px;
+    }
+
+    .area-utama {
+        grid-template-columns: 1fr;
+        margin: 14px;
+        gap: 14px;
+    }
+
+    .samping {
+        padding: 18px;
+    }
+
+    .samping .profil {
+        max-width: 140px;
+    }
+
+    .tengah {
+        min-height: 180px;
+        padding: 18px;
+    }
+
+    .kaki {
+        padding: 14px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 360px) {
+    .menu ul li {
+        flex-basis: 50%;
+    }
+
+    .menu a {
+        font-size: 13px;
+        padding: 10px 5px;
+    }
+
+    .kepala h1 {
+        font-size: 22px;
+    }
+}
+
+body {
+    --bg-body: #f4f6f8;
+    --bg-card: #ffffff;
+    --text-color: #333444;
+    --primary-color: #008080;
+}
+
+body.dark-mode {
+    --bg-body: #171a21;
+    --bg-card: #242936;
+    --text-color: #f1f1f1;
+    --primary-color: #80cbc4;
+}
+
+.tengah a {
+    color: #008080;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.tengah a:hover {
+    color: #005f5f;
+    text-decoration: underline;
+}
